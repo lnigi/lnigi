@@ -1,7 +1,7 @@
 <h1>Hey there, welcome to my profile!</h1>
 
 <h2>Who am I?</h2>
-I'm a student of Artificial Intelligence and Automation Engineering at Università degli Studi di Siena. I'm currently writing my final thesis for my MSc. 
+I'm a PhD researcher on Multimedia Forensics and Artificial Intelligence at Università degli Studi di Siena.
 
 <h2>What can I find here?</h2>
 On this profile you can find the code I wrote for some of my course projects during my studies. 
