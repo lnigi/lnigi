@@ -4,7 +4,7 @@
 I'm a PhD researcher on Multimedia Forensics and Artificial Intelligence at Università degli Studi di Siena.
 
 <h2>What can I find here?</h2>
-On this profile you can find the code I wrote for some of my course projects during my studies. 
+On this profile you can find the research I am currently carrying out and some of the code I wrote for some of my course projects during my university studies. 
 
 
 <!---
